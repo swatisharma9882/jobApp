@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+    <dict>
+        <key>LSApplicationQueriesSchemes</key>
+        <array>
+            <string>https</string>
+            <string>http</string>
+            <string>mailto</string>
+        </array>
+
+
+        <!-- Facebook Configuration -->
+        <key>FacebookAppID</key>
+        <string>764533846019990</string>
+
+        <key>FacebookClientToken</key>
+        <string>ff35ebf0039429bc104a0c78c3bcde2b</string>
+
+        <key>FacebookDisplayName</key>
+        <string>Nas</string>
+
+        <!-- All URL Schemes go here together -->
+        <key>CFBundleURLTypes</key>
+        <array>
+            <dict>
+                <key>CFBundleTypeRole</key>
+                <string>Editor</string>
+                <key>CFBundleURLSchemes</key>
+                <array>
+                    <!-- Facebook -->
+                    <string>fb764533846019990</string>
+
+                    <!-- Google Sign-In schemes -->
+                    <string>com.googleusercontent.apps.500653884682-kqitnjp1d03lu473gspiq09qs86d8l23</string>
+                    <string>com.googleusercontent.apps.745975364943-suiigjasfnt8ar0beqv61boafnh3012g</string>
+                    <string>com.googleusercontent.apps.500653884682-87dduediv36qhmevm7pqvsknup31cm2p</string>
+                </array>
+            </dict>
+        </array>
+
+        <!-- Allow Facebook SDK to detect installed apps -->
+        <key>LSApplicationQueriesSchemes</key>
+        <array>
+            <string>fbapi</string>
+            <string>fb-messenger-share-api</string>
+            <string>fbauth2</string>
+            <string>fbshareextension</string>
+            <string>google</string>
+            <string>com.googleusercontent.apps.500653884682-kqitnjp1d03lu473gspiq09qs86d8l23</string>
+        </array>
+
+        <!-- Rest of your plist unchanged -->
+        <key>CADisableMinimumFrameDurationOnPhone</key>
+        <true/>
+        <key>CFBundleDevelopmentRegion</key>
+        <string>$(DEVELOPMENT_LANGUAGE)</string>
+        <key>CFBundleDisplayName</key>
+        <string>Nas</string>
+        <key>CFBundleExecutable</key>
+        <string>$(EXECUTABLE_NAME)</string>
+        <key>CFBundleIdentifier</key>
+        <string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+        <key>CFBundleInfoDictionaryVersion</key>
+        <string>6.0</string>
+        <key>CFBundleName</key>
+        <string>Nas</string>
+        <key>CFBundlePackageType</key>
+        <string>APPL</string>
+        <key>CFBundleShortVersionString</key>
+        <string>$(FLUTTER_BUILD_NAME)</string>
+        <key>CFBundleSignature</key>
+        <string>????</string>
+        <key>CFBundleVersion</key>
+        <string>$(FLUTTER_BUILD_NUMBER)</string>
+        <key>LSRequiresIPhoneOS</key>
+        <true/>
+        <key>UIApplicationSupportsIndirectInputEvents</key>
+        <true/>
+        <key>UILaunchStoryboardName</key>
+        <string>LaunchScreen</string>
+        <key>UIMainStoryboardFile</key>
+        <string>Main</string>
+        <key>UISupportedInterfaceOrientations</key>
+        <array>
+            <string>UIInterfaceOrientationPortrait</string>
+            <string>UIInterfaceOrientationLandscapeLeft</string>
+            <string>UIInterfaceOrientationLandscapeRight</string>
+        </array>
+        <key>UISupportedInterfaceOrientations~ipad</key>
+        <array>
+            <string>UIInterfaceOrientationPortrait</string>
+            <string>UIInterfaceOrientationPortraitUpsideDown</string>
+            <string>UIInterfaceOrientationLandscapeLeft</string>
+            <string>UIInterfaceOrientationLandscapeRight</string>
+        </array>
+        <key>NSCameraUsageDescription</key>
+        <string>We need access to your camera to take pictures.</string>
+        <key>NSPhotoLibraryUsageDescription</key>
+        <string>We need access to your photo library to select images.</string>
+        <key>NSPhotoLibraryAddUsageDescription</key>
+        <string>We need access to save photos to your gallery.</string>
+        <key>NSLocationWhenInUseUsageDescription</key>
+        <string>We need access to your location while you are using the app.</string>
+        <key>NSLocationAlwaysUsageDescription</key>
+        <string>We need access to your location even when the app is in the background.</string>
+        <key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+        <string>We need your location to show it on the map.</string>
+        <key>GMSApiKey</key>
+        <string>AIzaSyC6Zokfi3gitR7winz93vg-HvFGAC83xDg</string>
+        <key>UIStatusBarHidden</key>
+        <true/>
+        <key>UIViewControllerBasedStatusBarAppearance</key>
+        <false/>
+    </dict>
+</plist>

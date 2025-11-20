@@ -1,0 +1,99 @@
+# ------------------------
+# macOS system files
+# ------------------------
+.DS_Store
+
+# ------------------------
+# Swap / temp files
+# ------------------------
+*.swp
+*.swo
+*.tmp
+
+# ------------------------
+# Flutter & Dart dependencies/build
+# ------------------------
+.dart_tool/
+.packages
+.pub-cache/
+.flutter-plugins
+.flutter-plugins-dependencies
+.flutter-*
+*.filecache
+
+# Build outputs
+build/
+**/build/
+*.dill
+
+# Flutter generated files
+.dart_tool/flutter_build/
+generated_plugin_registrant.dart
+
+# ------------------------
+# IDE/Editor
+# ------------------------
+.idea/
+*.iml
+.vscode/
+
+# ------------------------
+# Logs
+# ------------------------
+*.log
+
+# ------------------------
+# Environment files
+# ------------------------
+.env
+*.env
+
+# ------------------------
+# Python
+# ------------------------
+venv/
+__pycache__/
+
+# ------------------------
+# NodeJS
+# ------------------------
+node_modules/
+
+# ------------------------
+# Common binary and archive files
+# ------------------------
+*.zip
+*.tar
+*.gz
+*.rar
+*.7z
+*.iso
+*.mp4
+*.avi
+*.mov
+*.exe
+*.dll
+*.bin
+*.dill
+*.stamp
+*.json
+
+# ------------------------
+# Firebase / Config files to keep locally only
+# ------------------------
+google-services.json
+GoogleService-Info.plist
+
+# ------------------------
+# Android tool-specific
+# ------------------------
+android/app/google-services.json
+
+# ------------------------
+# iOS tool-specific
+# ------------------------
+ios/GoogleService-Info.plist
+service-account.json
+
+# FVM Version Cache
+.fvm/
